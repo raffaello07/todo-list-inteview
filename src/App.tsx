@@ -1,17 +1,27 @@
 import React, { useState } from "react";
-import './App.css';
+import "./App.css";
 
 export interface ToDo {
   id: number;
   text: string;
   completed: boolean;
-};
+}
 const TodoApp = () => {
-  // Your code goes here
+  const [todos, setTodos] = useState<ToDo[]>([]);
+  const [input, setInput] = useState("");
+  const [filter, setFilter] = useState("all"); // 'all' | 'completed' | 'pending'
 
-  return (
-    <p>todo list will go here</p>
-  );
+  const addTodo = () => {
+    // TODO: add a new todo
+  };
+
+  const toggleTodo = (id) => {
+    // TODO: toggle completed
+  };
+
+  const filteredTodos = []; // TODO: compute based on filter
+
+  return <p>todo list will go here</p>;
 };
 
 export default TodoApp;
